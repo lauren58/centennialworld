@@ -631,7 +631,6 @@ footer{padding:40px 0;border-top:1px solid color-mix(in srgb,var(--paper) 16%,va
       <button type="button" data-f="travel" aria-pressed="false">Travel</button>
       <button type="button" data-f="gaming" aria-pressed="false">Gaming</button>
     </div>
-    <p class="eyebrow rv" style="--i:4;margin-top:1rem" id="fcount" aria-live="polite"></p>
 
     <div class="stack" id="stack">
       <article class="case rv" data-cat="beverage" style="--i:0">
@@ -818,11 +817,11 @@ footer{padding:40px 0;border-top:1px solid color-mix(in srgb,var(--paper) 16%,va
   <div class="wrap">
     <p class="eyebrow rv">The TikTok experiment</p>
     <h2 class="rv" style="--i:1">We told people to watch<br>TikTok like a podcast.<br>It worked.</h2>
-    <p class="lede rv" style="--i:2;margin-top:1.4rem">In May 2026 we launched a long-form TikTok account for <em>Mini Scroll</em>. We were watching user behaviour shift and audiences become increasingly platform-agnostic, so we tested a theory: young people would watch an entire podcast on TikTok, and if they liked it, they would keep coming back. We publish <em>Mini Scroll</em>’s full and unedited stories — some are up to 20+ minutes long — with an on-screen prompt telling viewers to listen to it like a podcast. In under five months we built a cult following that watches <em>Mini Scroll</em> on TikTok specifically, and partners like Colgate, ING and Jurlique have jumped on board.</p>
+    <p class="lede rv" style="--i:2;margin-top:1.4rem">In May 2026 we launched a long-form TikTok account for <em>Mini Scroll</em>. We were watching user behaviour shift and audiences become increasingly platform-agnostic, so we tested a theory: young people would watch an entire podcast on TikTok, and if they liked it, they would keep coming back. We publish <em>Mini Scroll</em>’s full and unedited stories — some are up to 20+ minutes long — with an on-screen prompt telling viewers to listen to it like a podcast. In six months we built a cult following that watches <em>Mini Scroll</em> on TikTok specifically, and partners like Colgate, ING and Jurlique have jumped on board.</p>
     <div class="stat-grid rv" style="--i:3;margin-top:3rem">
-      <div><span class="num" data-count="35" data-suffix="M">0</span><p>Unique TikTok views</p></div>
-      <div><span class="num" data-count="38.6" data-suffix="K" data-dec="1">0</span><p>Shares</p></div>
-      <div><span class="num" data-count="31.3" data-suffix="K" data-dec="1">0</span><p>Comments</p></div>
+      <div><span class="num" data-count="42" data-suffix="M">0</span><p>TikTok views</p></div>
+      <div><span class="num" data-count="51.8" data-suffix="K" data-dec="1">0</span><p>Shares</p></div>
+      <div><span class="num" data-count="45.1" data-suffix="K" data-dec="1">0</span><p>Comments</p></div>
       <div><span class="num" data-count="50" data-suffix="%" data-prefix="+">0</span><p>Listener growth</p></div>
     </div>
     <p class="eyebrow rv" style="--i:4;margin-top:1.8rem">16 May – 30 September 2026</p>
@@ -892,7 +891,7 @@ footer{padding:40px 0;border-top:1px solid color-mix(in srgb,var(--paper) 16%,va
     <div class="kit rv" id="kit">
       <div class="kit-copy">
         <h3>Take it with you</h3>
-        <p>The full media kit and our case studies, as PDFs. Tell us where to send you &mdash; we&rsquo;ll open them straight away.</p>
+        <p>Get our media kit and case studies to your inbox.</p>
       </div>
       <div class="kit-action">
         <button type="button" class="btn" id="kit-open">Get the media kit</button>
@@ -1101,8 +1100,7 @@ footer{padding:40px 0;border-top:1px solid color-mix(in srgb,var(--paper) 16%,va
 
   /* ---- case study sector filter ---- */
   var fbar = document.getElementById("filters"),
-      cases = Array.prototype.slice.call(document.querySelectorAll(".case")),
-      fcount = document.getElementById("fcount");
+      cases = Array.prototype.slice.call(document.querySelectorAll(".case"));
   function applyFilter(f, userInitiated){
     var shown = 0;
     cases.forEach(function(c){
@@ -1115,7 +1113,6 @@ footer{padding:40px 0;border-top:1px solid color-mix(in srgb,var(--paper) 16%,va
         if (userInitiated) c.classList.add("in");
       }
     });
-    fcount.textContent = shown + (shown === 1 ? " campaign" : " campaigns");
   }
   if (fbar){
     fbar.addEventListener("click", function(e){
